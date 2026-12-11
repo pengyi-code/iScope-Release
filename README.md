@@ -5,7 +5,7 @@
 ## 快速下载最新版
 
 - 👉 **[点击前往最新版下载页 (Releases/latest)](https://github.com/pengyi-code/iScope-Release/releases/latest)**
-- 📦 **v3.5.0 免安装便携版直链**：[PathView_v3.5.0_win-x64.zip](https://github.com/pengyi-code/iScope-Release/releases/download/v3.5.0/PathView_v3.5.0_win-x64.zip)
+- 📦 **v3.6.0 免安装便携版直链**：[PathView_v3.6.0_win-x64.zip](https://github.com/pengyi-code/iScope-Release/releases/download/v3.6.0/PathView_v3.6.0_win-x64.zip)
 
 ## 运行环境要求
 
@@ -19,8 +19,8 @@
 2. 双击运行 `PathView.exe` 即可启动使用，也支持将 `.dat` 插补数据（含华中数控模拟器生成的 `Biip.dat`）、多份 `.nc` 加工程序或 `.isurfproj` 分析工程直接拖入窗口打开。
 3. 支持同时打开多份编程轨迹与多份插补数据叠加/平移对比、三模式轨迹误差色谱分析（对齐原版 iSurfine-HNC 空间弧长算法）、自定义轨迹样式与行号定位、命名视图快照保存与一键切换（随工程文件持久化）、框选/反选隐藏轨迹段或插补点、HNC-8 在线实时采样、信号色谱与示波器双向联动分析及工程保存恢复。
 
-## 版本校验信息（v3.5.0）
+## 版本校验信息（v3.6.0）
 
-- **文件名**：`PathView_v3.5.0_win-x64.zip`
-- **文件大小**：73.73 MB（77,311,049 字节）
-- **SHA-256**：`2834B974D107CB807EDB1B9C268FE25380075BA546280ED672CEE8A1324B545D`
+- **文件名**：`PathView_v3.6.0_win-x64.zip`
+- **文件大小**：73.78 MB（77,366,858 字节）
+- **SHA-256**：`B55EAD6B63FFAA7FA32DB0E2493CFBD3551DE500DCCEA006051529BAB660E33B`
